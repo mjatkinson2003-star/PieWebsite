@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Crust</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Navigation Bar -->
+<nav>
+    <h1 class="logo">The Crust</h1>
+    <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="basket-icon" id="basket-icon">
+        🛒 <span class="basket-count" id="basket-count">0</span>
+    </div>
+</nav>
+
+<!-- Hero Section -->
+<section id="hero">
+    <img src="images/logo.png" alt="The Crust Logo" class="hero-logo"/>
+</section>
+
+<!-- Menu Section -->
+<section id="menu">
+    <h2>Our Menu</h2>
+    <div class="delivery-notice">
+        <p>🚚 Order <strong>10 or more pies</strong> and we'll deliver to you!
+        Under 10 pies requires self collection.</p>
+    </div>
+    <div class="menu-grid">
+
+        <div class="menu-item">
+            <img src="images/pieBasic.jpeg" 
+                data-src="images/pieBasic.jpeg" 
+                data-hover="images/chickenMayo.jpeg" 
+                alt="Chicken Mayo Pie" 
+                class="pie-img"/>
+            <h3>Chicken Mayo Pie</h3>
+            <p>Creamy chicken mayo filling in a golden crust</p>
+            <span class="price">N$20</span>
+            <div class="quantity-selector">
+                <button class="qty-btn minus">−</button>
+                <span class="qty-value">0</span>
+                <button class="qty-btn plus">+</button>
+            </div>
+            <button class="btn order-btn add-to-basket">Add to Basket</button>
+        </div>
+
+        <div class="menu-item">
+            <img src="images/pieBasic.jpeg"
+                data-src="images/pieBasic.jpeg" 
+                data-hover="images/pepperSteak.jpeg" 
+                alt="Pepper Steak Pie" 
+                class="pie-img"/>
+            <h3>Pepper Steak Pie</h3>
+            <p>Tender steak in a rich pepper gravy filling</p>
+            <span class="price">N$25</span>
+            <div class="quantity-selector">
+                <button class="qty-btn minus">−</button>
+                <span class="qty-value">0</span>
+                <button class="qty-btn plus">+</button>
+            </div>
+            <button class="btn order-btn add-to-basket">Add to Basket</button>
+        </div>
+
+        <div class="menu-item">
+            <img src="images/pieBasic.jpeg"
+                data-src="images/pieBasic.jpeg"
+                data-hover="images/hamburger.jpeg"
+                alt="Hamburger Pie" 
+                class="pie-img"/>
+            <h3>Hamburger Pie</h3>
+            <p>Classic hamburger pie baked fresh</p>
+            <span class="price">N$25</span>
+            <div class="quantity-selector">
+                <button class="qty-btn minus">−</button>
+                <span class="qty-value">0</span>
+                <button class="qty-btn plus">+</button>
+            </div>
+            <button class="btn order-btn add-to-basket">Add to Basket</button>
+        </div>
+
+        <div class="menu-item">
+            <img src="images/pieBasic.jpeg" 
+                data-src="images/pieBasic.jpeg" 
+                data-hover="images/special.jpeg" 
+                alt="Special Pie" 
+                class="pie-img"/>
+            <h3>Special Pie</h3>
+            <p>Classic special pie baked fresh</p>
+            <span class="price">N$20</span>
+            <div class="quantity-selector">
+                <button class="qty-btn minus">−</button>
+                <span class="qty-value">0</span>
+                <button class="qty-btn plus">+</button>
+            </div>
+            <button class="btn order-btn add-to-basket">Add to Basket</button>
+        </div>
+
+        <div class="menu-item">
+            <img src="images/sausageRollBasic.jpeg" 
+            data-src="images/sausageRollBasic.jpeg" 
+            data-hover="images/sausageRollBite.jpeg" 
+            alt="Game Sausage Roll" 
+            class="pie-img"/>
+            <h3>Game Sausage Roll</h3>
+            <p>Classic game sausage roll baked fresh</p>
+            <span class="price">N$17</span>
+            <div class="quantity-selector">
+                <button class="qty-btn minus">−</button>
+                <span class="qty-value">0</span>
+                <button class="qty-btn plus">+</button>
+            </div>
+            <button class="btn order-btn add-to-basket">Add to Basket</button>
+        </div>
+
+    </div>
+</section>
+
+<!-- How It Works + Order Section -->
+<section id="how-it-works">
+    <h2>How It Works</h2>
+    <div class="steps">
+        <div class="step">🛒<p>Place your order</p></div>
+        <div class="step">⏳<p>Allow 3 days for preparation</p></div>
+        <div class="step">🧊<p>Collect your frozen pies</p></div>
+        <div class="step">🔥<p>Reheat at home and enjoy!</p></div>
+    </div>
+    <div class="order-box">
+        <h3>Choose Your Collection Date</h3>
+        <p>Select a date at least 3 days from today</p>
+        <input type="text" id="datepicker" placeholder="Pick a date" readonly/>
+        <br><br>
+        <button class="btn" id="whatsapp-order">📱 Send Order via WhatsApp</button>
+    </div>
+</section>
+
+<!-- About Us Section -->
+<section id="about">
+    <h2>About Us</h2>
+    <p>We are a family run business based in Windhoek, Namibia.
+    Every pie is handmade with love using fresh local ingredients,
+    then carefully frozen so you can enjoy them fresh from your own oven.
+    Please note that we require <strong>3 days notice</strong>
+    before your collection date so we can bake your order fresh just for you.</p>
+</section>
+
+<!-- Contact Section -->
+<section id="contact">
+    <h2>Get In Touch</h2>
+    <p> Ready to order?
+        Or do you have any questions?
+         Reach out to us directly on WhatsApp</p>
+    <a href="https://wa.me/264811407100" class="btn" target="_blank">Chat on WhatsApp</a>
+    <p class="contact-details">📍 Windhoek, Namibia</p>
+    <p class="contact-details">📞 +264 81 140 7100</p>
+</section>
+
+<!-- Footer -->
+<footer>
+    <p>&copy; 2026 The Crust. All rights reserved.</p>
+</footer>
+
+<!-- Basket Sidebar -->
+<div class="basket-sidebar" id="basket-popup">
+    <h2>🛒 Your Basket</h2>
+    <button class="btn" id="clear-basket">🗑️ Clear Basket</button>
+    <div id="basket-items"></div>
+    <div class="basket-total">
+        <p>🥧 Total Pies: <span id="basket-pie-count">0</span></p>
+        <p>💰 Total: <span id="basket-total">N$0</span></p>
+    </div>
+    
+    <button class="btn" id="submit-order">Submit Order</button>
+    <button class="btn" id="close-basket">Continue Shopping</button>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
+<script src="script.js"></script>
+</body>
+</html>
